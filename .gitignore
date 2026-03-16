@@ -1,0 +1,30 @@
+# Visual Studio user state
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+# Build output
+build/
+x64/
+Debug/
+Release/
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# Packaged releases
+Releases/
+*.zip
+
+# Deployed plugin binaries
+ArkApi/Plugins/ExoStructures/*.dll
+ArkApi/Plugins/ExoStructures/*.exp
+ArkApi/Plugins/ExoStructures/*.lib
+ArkApi/Plugins/ExoStructures/*.pdb

@@ -1,0 +1,76 @@
+{
+  // Schema version for the current plugin format. Leave this at 1.
+  "version": 1,
+
+  // Each object in this array targets one exact structure blueprint.
+  "overrides": [
+    {
+      // Exact structure class path after normalization.
+      // Accepted forms include raw /Game paths and Blueprint'/Class' wrapped paths.
+      "blueprint": "/Game/Mods/MyMod/Structures/MyStorage.MyStorage_C",
+
+      // Sets both current and max health when a new structure is placed.
+      "hp": 15000,
+
+      // Sets the inventory slot count for inventory-capable structures.
+      "slots": 250,
+
+      // Sets the inventory weight limit.
+      "max_inventory_weight": 50000,
+
+      // Multiplies crafting speed. 1 = default, 2 = twice as fast, 0 = no crafting progress.
+      "crafting_speed": 2,
+
+      // Maximum number of queued crafting jobs.
+      "max_craft_queue": 50,
+
+      // Maximum distance in Unreal units for remote inventory access.
+      "remote_view_distance": 1800,
+
+      // Replaces the displayed inventory/container name.
+      "inventory_name_override": "Mega Storage"
+    },
+    {
+      "blueprint": "/Game/Mods/MyMod/Structures/MyPoweredContainer.MyPoweredContainer_C",
+
+      // Base decay timer in seconds before the structure auto-destroys.
+      "decay_seconds": 2592000,
+
+      // Multiplier applied to decay timing. 1 = default, 0 can effectively disable decay.
+      "decay_multiplier": 0,
+
+      // How often, in seconds, the structure performs a repair tick.
+      "repair_interval_seconds": 60,
+
+      // Repair amount per repair tick as a percent from 0 to 100.
+      "repair_percent_per_interval": 10,
+
+      // Demolish return amount as a percent from 0 to 100.
+      "demolish_resource_return_percent": 75,
+
+      // Fuel usage multiplier. Lower values burn fuel slower.
+      "fuel_consumption_multiplier": 0.5,
+
+      // Radius in Unreal units for nearby powered structures.
+      "powered_range": 1200,
+
+      // Exact solar refresh interval in seconds. The plugin sets min, max, and current interval to this value.
+      "solar_refresh_interval_seconds": 30,
+
+      // Maximum placement distance in Unreal units.
+      "placement_max_range": 1200,
+
+      // Maximum snap search distance in Unreal units.
+      "max_snap_range": 600
+    },
+    {
+      "blueprint": "/Game/Mods/MyMod/Structures/MyCropPlot.MyCropPlot_C",
+
+      // Exact crop refresh interval in seconds.
+      "crop_refresh_interval_seconds": 45,
+
+      // Fertilizer drain multiplier. Lower values consume fertilizer more slowly.
+      "fertilizer_consumption_multiplier": 0.5
+    }
+  ]
+}

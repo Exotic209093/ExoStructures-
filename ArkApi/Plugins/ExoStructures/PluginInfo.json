@@ -1,0 +1,7 @@
+{
+  "FullName": "ExoStructures",
+  "Description": "JSON-driven structure overrides for ARK: Survival Evolved.",
+  "Version": 1.1,
+  "MinApiVersion": 3.55,
+  "Dependencies": []
+}

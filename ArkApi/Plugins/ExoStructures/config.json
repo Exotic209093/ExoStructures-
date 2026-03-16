@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "overrides": [
+    {
+      "blueprint": "/Game/Mods/MyMod/Structures/MyStorage.MyStorage_C",
+      "hp": 15000,
+      "slots": 250,
+      "max_inventory_weight": 50000,
+      "crafting_speed": 2,
+      "max_craft_queue": 50,
+      "remote_view_distance": 1800,
+      "inventory_name_override": "Mega Storage"
+    },
+    {
+      "blueprint": "/Game/Mods/MyMod/Structures/MyPoweredContainer.MyPoweredContainer_C",
+      "decay_seconds": 2592000,
+      "decay_multiplier": 0,
+      "repair_interval_seconds": 60,
+      "repair_percent_per_interval": 10,
+      "demolish_resource_return_percent": 75,
+      "fuel_consumption_multiplier": 0.5,
+      "powered_range": 1200,
+      "solar_refresh_interval_seconds": 30,
+      "placement_max_range": 1200,
+      "max_snap_range": 600
+    },
+    {
+      "blueprint": "/Game/Mods/MyMod/Structures/MyCropPlot.MyCropPlot_C",
+      "crop_refresh_interval_seconds": 45,
+      "fertilizer_consumption_multiplier": 0.5
+    }
+  ]
+}
